@@ -1,5 +1,8 @@
-export const Country= () => {
+import {CountrySection} from "../components/UI/CountrySection"
+export const Country= ({countryInfo}) => {
     return(
-        <div>Country</div>
+      <>
+       <CountrySection/>
+      </>
     )
 }

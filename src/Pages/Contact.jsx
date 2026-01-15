@@ -1,5 +1,6 @@
+import { ContactSection } from "../components/UI/ContactSection"
 export const Contact= () => {
     return(
-        <div>Contact</div>
+        <ContactSection/>
     )
 }
